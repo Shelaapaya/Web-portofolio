@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Shela Maria Meka | Aspiring Medical Specialist</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&family=Nunito+Sans:wght@400;600;700&family=Quicksand:wght@700&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@100..900&family=Plus+Jakarta+Sans:wght@100..900&family=Quicksand:wght@100..900&display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container": "#f5eced",
+                        "inverse-primary": "#e9bacd",
+                        "on-tertiary-container": "#4d6142",
+                        "secondary-container": "#f8d8db",
+                        "tertiary": "#506445",
+                        "surface-dim": "#e0d8d9",
+                        "error": "#ba1a1a",
+                        "inverse-on-surface": "#f7eff0",
+                        "tertiary-container": "#c5dcb5",
+                        "surface-variant": "#e9e0e2",
+                        "on-surface-variant": "#4f4448",
+                        "secondary-fixed-dim": "#debfc2",
+                        "tertiary-fixed-dim": "#b7cda7",
+                        "on-tertiary-fixed": "#0e2007",
+                        "on-secondary-container": "#755d5f",
+                        "inverse-surface": "#342f31",
+                        "on-surface": "#1e1b1c",
+                        "error-container": "#ffdad6",
+                        "surface-container-lowest": "#ffffff",
+                        "on-primary-fixed-variant": "#5f3c4d",
+                        "outline-variant": "#d2c3c7",
+                        "surface-container-low": "#faf1f3",
+                        "on-secondary": "#ffffff",
+                        "on-tertiary": "#ffffff",
+                        "secondary": "#70585b",
+                        "primary-fixed": "#ffd8e7",
+                        "outline": "#817478",
+                        "surface-tint": "#795465",
+                        "on-background": "#1e1b1c",
+                        "on-primary": "#ffffff",
+                        "on-error-container": "#93000a",
+                        "surface-container-highest": "#e9e0e2",
+                        "on-secondary-fixed": "#281719",
+                        "surface": "#fff8f8",
+                        "on-primary-fixed": "#2e1221",
+                        "on-tertiary-fixed-variant": "#394c2f",
+                        "surface-container-high": "#efe6e7",
+                        "surface-bright": "#fff8f8",
+                        "on-secondary-fixed-variant": "#574144",
+                        "primary-fixed-dim": "#e9bacd",
+                        "tertiary-fixed": "#d2eac2",
+                        "secondary-fixed": "#fbdbde",
+                        "on-error": "#ffffff",
+                        "background": "#fff8f8",
+                        "primary": "#795465",
+                        "on-primary-container": "#765162",
+                        "primary-container": "#f8c8dc"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "container-max": "1140px",
+                        "base": "8px",
+                        "gutter": "24px",
+                        "margin-mobile": "20px",
+                        "section-gap": "80px"
+                    },
+                    "fontFamily": {
+                        "body-md": ["Nunito Sans"],
+                        "display-lg-mobile": ["Plus Jakarta Sans"],
+                        "body-lg": ["Nunito Sans"],
+                        "display-lg": ["Plus Jakarta Sans"],
+                        "headline-md": ["Plus Jakarta Sans"],
+                        "label-caps": ["Quicksand"]
+                    },
+                    "fontSize": {
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "display-lg-mobile": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                        "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                        "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "700"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .reveal { opacity: 0; transform: translateY(30px); transition: all 0.8s ease-out; }
+        .reveal.active { opacity: 1; transform: translateY(0); }
+        .card-shadow { box-shadow: 0 10px 30px -10px rgba(121, 84, 101, 0.15); }
+        .glow-hover:hover { box-shadow: 0 0 20px rgba(248, 200, 220, 0.6); }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body-md overflow-x-hidden">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-md shadow-sm">
+<div class="max-w-container-max mx-auto flex justify-between items-center px-margin-mobile md:px-gutter h-16">
+<a class="font-headline-md text-headline-md font-bold text-primary tracking-tight" href="#">Shela Maria Meka</a>
+<div class="hidden md:flex gap-gutter items-center">
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" href="#about">About</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" href="#skills">Skills</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" href="#showcase">Showcase</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" href="#experience">Experience</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" href="#education">Education</a>
+<a class="px-6 py-2 bg-primary text-on-primary rounded-full font-label-caps text-label-caps hover:opacity-80 transition-opacity active:scale-95 duration-200" href="#contact">Contact</a>
+</div>
+<button class="md:hidden text-primary" id="mobile-menu-btn">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</nav>
+<!-- Hero Section -->
+<header class="pt-32 pb-section-gap px-margin-mobile relative overflow-hidden">
+<div class="max-w-container-max mx-auto grid md:grid-cols-2 gap-gutter items-center">
+<div class="order-2 md:order-1 reveal">
+<h2 class="font-label-caps text-label-caps text-primary tracking-widest mb-4">WELCOME TO MY PORTFOLIO</h2>
+<h1 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-primary mb-6">
+                    Shela Maria Meka
+                </h1>
+<p class="font-headline-md text-headline-md text-secondary mb-8">
+                    Aspiring International Medical Specialist
+                </p>
+<div class="flex flex-wrap gap-4">
+<a class="px-8 py-4 bg-primary text-on-primary rounded-full font-label-caps text-label-caps flex items-center gap-2 transition-transform hover:scale-105 active:scale-95" href="#contact">
+                        CONTACT ME <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+<a class="px-8 py-4 border border-primary text-primary rounded-full font-label-caps text-label-caps hover:bg-primary/5 transition-colors" href="#showcase">
+                        VIEW SHOWCASE
+                    </a>
+</div>
+</div>
+<div class="order-1 md:order-2 flex justify-center reveal">
+<div class="relative w-64 h-64 md:w-96 md:h-96">
+<div class="absolute inset-0 bg-primary-container rounded-full animate-pulse blur-3xl opacity-30"></div>
+<img alt="Shela Maria Meka Profile" class="w-full h-full object-cover rounded-full border-8 border-surface shadow-xl relative z-10" src="https://lh3.googleusercontent.com/aida-public/AB6AXuByufj6y6qdOHsjMBy8uGyrXNtn5DiCZ9KOeYEZ_FdEkXTXIlOznEROQ-yknPw-SVU2k_biI1_2N2Z1iVZR6UzG6XA86nldCjAgMuz7qMSnf63dGLkX8hoTXTf2NDRHvNKzQujrvPjRGwFBHX9HlfTe4trb5c2eu3iZBq5P3P4y5ZdA4eiZ7Y_wEuUwknv4MDCQ1SUVYqGDn7y8Md1HwMLN3h--831bRpz8svTOOMvlPXmPRMpmhGTD0MgbRhHsQpzD6NAjECISA-0"/>
+</div>
+</div>
+</div>
+<!-- Abstract Element -->
+<div class="absolute -bottom-10 -left-10 w-64 h-64 bg-secondary-container rounded-full opacity-20 blur-2xl"></div>
+</header>
+<!-- About Me -->
+<section class="py-section-gap px-margin-mobile bg-surface-container-low relative" id="about">
+<div class="max-w-container-max mx-auto grid md:grid-cols-2 gap-16 items-center">
+<div class="reveal">
+<div class="w-full aspect-square rounded-2xl overflow-hidden card-shadow relative">
+<img alt="Shela Maria Meka Logo" class="w-full h-full object-contain p-12 bg-white" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCJNeV3ERFZ_3nITBKm1ZtuEpGmqJFsM8g6l_hKUrs5CSAEDekOV_Mv2d3y7qa_n10BUkwVDPCf3EQnZuXd9eFpVbgXEzWTiuavv57bNpfbZTEvNxdtlJ1hqppmnhD6sXDOc8uo4SkVaVJqte0sT-n0maz2AH-ubjZ0SZpFWI3qaCpIHG49ZSi3GGSGpggsdY0Us-xWdVUowbRl5j8D73EMUlA3LkyW34_aQgZjEWlsMyw-yJuTL8YvXjRMJBVXFrR_RosH-vM_BVU"/>
+</div>
+</div>
+<div class="reveal">
+<span class="font-label-caps text-label-caps text-primary">BIO DATA</span>
+<h2 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-on-surface mt-2 mb-8">Nurturing Ambition & Digital Skills</h2>
+<div class="space-y-6 text-on-surface-variant font-body-lg text-body-lg">
+<p>
+                        I am a dedicated high school student currently pursuing my studies with a clear vision: to become an international medical specialist. My journey is fueled by a passion for healthcare and a commitment to helping others on a global scale.
+                    </p>
+<p>
+                        Beyond my medical aspirations, I am actively broadening my horizons in the digital world. Learning HTML and CSS has allowed me to blend technical precision with creative expression, skills that I believe are essential in the modern professional landscape.
+                    </p>
+<div class="flex items-center gap-4 pt-4">
+<div class="p-3 bg-primary-container rounded-lg">
+<span class="material-symbols-outlined text-primary">medical_services</span>
+</div>
+<p class="font-headline-md text-headline-md text-primary">Medicine & Technology</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Skills Section -->
+<section class="py-section-gap px-margin-mobile max-w-container-max mx-auto" id="skills">
+<div class="text-center mb-16 reveal">
+<h2 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-primary mb-4">Core Competencies</h2>
+<p class="text-on-surface-variant max-w-2xl mx-auto">A balance of technical proficiency and soft skills essential for leadership and future medical practice.</p>
+</div>
+<div class="grid md:grid-cols-3 gap-gutter reveal">
+<!-- Technical -->
+<div class="bg-surface p-8 rounded-2xl card-shadow border-t-4 border-primary">
+<span class="material-symbols-outlined text-primary text-4xl mb-6">code</span>
+<h3 class="font-headline-md text-headline-md mb-6">Development</h3>
+<div class="space-y-6">
+<div>
+<div class="flex justify-between mb-2"><span class="font-bold">HTML5</span><span>85%</span></div>
+<div class="w-full bg-surface-variant h-2 rounded-full overflow-hidden">
+<div class="bg-primary h-full w-[85%] rounded-full"></div>
+</div>
+</div>
+<div>
+<div class="flex justify-between mb-2"><span class="font-bold">CSS3</span><span>70%</span></div>
+<div class="w-full bg-surface-variant h-2 rounded-full overflow-hidden">
+<div class="bg-primary h-full w-[70%] rounded-full"></div>
+</div>
+</div>
+</div>
+</div>
+<!-- Soft Skills -->
+<div class="bg-surface p-8 rounded-2xl card-shadow border-t-4 border-secondary">
+<span class="material-symbols-outlined text-secondary text-4xl mb-6">groups</span>
+<h3 class="font-headline-md text-headline-md mb-6">Leadership</h3>
+<div class="space-y-6">
+<div>
+<div class="flex justify-between mb-2"><span class="font-bold">Public Speaking</span><span>90%</span></div>
+<div class="w-full bg-surface-variant h-2 rounded-full overflow-hidden">
+<div class="bg-secondary h-full w-[90%] rounded-full"></div>
+</div>
+</div>
+<div>
+<div class="flex justify-between mb-2"><span class="font-bold">Team Management</span><span>80%</span></div>
+<div class="w-full bg-surface-variant h-2 rounded-full overflow-hidden">
+<div class="bg-secondary h-full w-[80%] rounded-full"></div>
+</div>
+</div>
+</div>
+</div>
+<!-- Productivity -->
+<div class="bg-surface p-8 rounded-2xl card-shadow border-t-4 border-tertiary">
+<span class="material-symbols-outlined text-tertiary text-4xl mb-6">data_usage</span>
+<h3 class="font-headline-md text-headline-md mb-6">Productivity</h3>
+<div class="space-y-6">
+<div>
+<div class="flex justify-between mb-2"><span class="font-bold">MS Office Suite</span><span>95%</span></div>
+<div class="w-full bg-surface-variant h-2 rounded-full overflow-hidden">
+<div class="bg-tertiary h-full w-[95%] rounded-full"></div>
+</div>
+</div>
+<div>
+<div class="flex justify-between mb-2"><span class="font-bold">Administrative</span><span>85%</span></div>
+<div class="w-full bg-surface-variant h-2 rounded-full overflow-hidden">
+<div class="bg-tertiary h-full w-[85%] rounded-full"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Showcase Carousel -->
+<section class="py-section-gap bg-surface-container overflow-hidden" id="showcase">
+<div class="px-margin-mobile max-w-container-max mx-auto mb-12 flex justify-between items-end reveal">
+<div>
+<h2 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-primary">Creative Showcase</h2>
+<p class="text-on-surface-variant">Recent projects from web development and school assignments.</p>
+</div>
+<div class="flex gap-4">
+<button class="w-12 h-12 rounded-full border border-primary text-primary flex items-center justify-center hover:bg-primary hover:text-on-primary transition-all" onclick="scrollShowcase(-1)">
+<span class="material-symbols-outlined">chevron_left</span>
+</button>
+<button class="w-12 h-12 rounded-full border border-primary text-primary flex items-center justify-center hover:bg-primary hover:text-on-primary transition-all" onclick="scrollShowcase(1)">
+<span class="material-symbols-outlined">chevron_right</span>
+</button>
+</div>
+</div>
+<div class="flex gap-8 overflow-x-auto px-margin-mobile md:px-gutter no-scrollbar scroll-smooth reveal pb-8" id="showcase-track">
+<!-- Item 1 -->
+<div class="min-w-[300px] md:min-w-[400px] bg-white rounded-3xl overflow-hidden card-shadow group">
+<div class="h-64 bg-cover bg-center transition-transform duration-500 group-hover:scale-110" data-alt="A clean and modern website interface for a biodata page featuring pastel colors, elegant typography, and organized grid layouts for personal information. The style is professional and minimalist, reflecting a medical student's personal brand." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuA0Lf8D1VjkcdUio_8BD_xAtFttgociYVlgEu2Cnasy1p1IFXn8G72ZInJGzoHBAiDQn_-nWQqv2mqg9w0YlMYxdkIVlyCL6ifQ12AytI6wprhTus_TK1twPsztR2JvnZv4D1qcdcDNUUWE1aqR_kTrwVy_q2v6bbvzP3tz3EjDoWtjyKxwI-YJb-PlEzX5t9QVrQLPzk6tCEHNpXEiAy0gEiYc8U-czlu32EDOWQ8jjc4eJACAzua7r_YTzCdC5iQRRPdwMn3FUL8')"></div>
+<div class="p-8">
+<h4 class="font-headline-md text-headline-md mb-2">Biodata HTML</h4>
+<p class="text-on-surface-variant mb-6">Personal information page built with semantic HTML and custom CSS.</p>
+<button class="w-full py-3 bg-secondary-container text-on-secondary-container rounded-xl font-bold hover:bg-primary-container transition-colors">Lihat Project</button>
+</div>
+</div>
+<!-- Item 2 -->
+<div class="min-w-[300px] md:min-w-[400px] bg-white rounded-3xl overflow-hidden card-shadow group">
+<div class="h-64 bg-cover bg-center transition-transform duration-500 group-hover:scale-110" data-alt="A website design for a modern high school landing page featuring a soft pink and white color scheme. It includes a navigation bar, a welcoming hero section, and cards displaying school facilities and programs. The visual style is youthful yet organized." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuD9mNtNctEFHKhhgzd0T_WsunLU6h-BQJnmjzINJJG31Q8q5nMaGC3pkLAOdeuaX5EmA5WlIMXNIA1p6pe3H-br5ZH1Ik2K-EnHHJjn1h3llY0u_WUbK9RUKNGUlnM6CzydcL0Dg75OoMqinjE5hnQZlGZN2HJOEss47BnNEJA33b55G88uhL0zPBIChjQDkU3ZX3StketicMrkPVd48cQtT9-5AHSq6oskw3W0aZB7ZX-23LpoaXgb37RVJ7sl0FjpwCHzN5sOQ0Q')"></div>
+<div class="p-8">
+<h4 class="font-headline-md text-headline-md mb-2">Website Sekolah</h4>
+<p class="text-on-surface-variant mb-6">Informational landing page designed for an educational institution.</p>
+<button class="w-full py-3 bg-secondary-container text-on-secondary-container rounded-xl font-bold hover:bg-primary-container transition-colors">Lihat Project</button>
+</div>
+</div>
+<!-- Item 3 -->
+<div class="min-w-[300px] md:min-w-[400px] bg-white rounded-3xl overflow-hidden card-shadow group">
+<div class="h-64 bg-cover bg-center transition-transform duration-500 group-hover:scale-110" data-alt="A digital portfolio showcase displaying various medical research papers and student certificates. The scene is lit with warm, soft pink professional lighting, creating an atmosphere of academic excellence and aspiration. Everything is presented in a high-end editorial layout." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuD4uP1wGW7jmED59pVYPtzkqqeVmxi6mWtv1mTgUqGmsan2LNV8qB9KXR979KCjXgzwrqbImDc2CYMTLJVwIsxLVS1tPvO7uZ1KbAKcvmq974gbzInvBoI5Jla8h95PRzBRgwCMuYSBH2kaWCLRrDhzYhUFIn7YiK46K6IMb5s0Vcrm2oNY-joRhCjJ6No06uLi4IgT6pVTQS4Qc3jy2yzR4AYYIF_vxprHLcFhQjxfgbHORNWHHxfs5lmoF1ON5jyvPmYml-4PQfM')"></div>
+<div class="p-8">
+<h4 class="font-headline-md text-headline-md mb-2">Medical Research Blog</h4>
+<p class="text-on-surface-variant mb-6">A conceptual blog layout exploring topics in international medicine.</p>
+<button class="w-full py-3 bg-secondary-container text-on-secondary-container rounded-xl font-bold hover:bg-primary-container transition-colors">Lihat Project</button>
+</div>
+</div>
+<!-- Item 4 -->
+<div class="min-w-[300px] md:min-w-[400px] bg-white rounded-3xl overflow-hidden card-shadow group">
+<div class="h-64 bg-cover bg-center transition-transform duration-500 group-hover:scale-110" data-alt="An elegant UI dashboard for a student volunteer organization. The layout features clean cards, pastel accents, and intuitive navigation. The aesthetic is professional and caring, using a warm primary palette with plenty of white space." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCAajJth7LDv_f39_VGX9-gcc_zRX_Cr5GIH5Upj7C4iNfV-khgMSTRQYExjuG8KfYg6Sl4WnIRzCEdwS6UpwY0XS4nuNvnNE0rNJScNJean3cJZCUueMM6XZXjiuTxzizxUnUwr4pJKGYXajVJn1pd1ozkAI3F5WAqwUg9nf3nnR-WWn9NjGBL8yqqENN_jsiZ719B4c43IYGhYOVNmlMwDw-WzjRMLMQ3Pr9gGHWtylvVZSFIqwfsEhc_EI45f58Sx-LIlvABbjc')"></div>
+<div class="p-8">
+<h4 class="font-headline-md text-headline-md mb-2">Volunteer Portal</h4>
+<p class="text-on-surface-variant mb-6">A management portal concept for student organizations and events.</p>
+<button class="w-full py-3 bg-secondary-container text-on-secondary-container rounded-xl font-bold hover:bg-primary-container transition-colors">Lihat Project</button>
+</div>
+</div>
+<!-- Item 5 -->
+<div class="min-w-[300px] md:min-w-[400px] bg-white rounded-3xl overflow-hidden card-shadow group">
+<div class="h-64 bg-cover bg-center transition-transform duration-500 group-hover:scale-110" data-alt="A minimalist presentation design showing anatomical diagrams and medical notes in a clean, soft-minimalist digital format. The lighting is soft and flattering, emphasizing clarity and disciplined academic focus. Pink pastel tints highlight key information." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDmusAFmOz7Zhw13hj1QFwsQJ6-jjA4JfxxRbweD0jG8Ce6gdDrPvLySukKC0mBQ5THTxte0CyjueKxkcbB4-3HaCwecEHfulYjhZGZtknWtGb3aqioHjlkRnlx-5nZ5SGiA42thkB7aL7L219DSRXdMTMAG7WJa3X1H5Q6tqnnt6Yy_ECyoKB67ialU14DZL0G9_njLWS3DxKO30tQ9m-sNLnjE93-7KVINMBgApPQw7d_W2ktVqGhijdsHtYjwpqMd6YayXtnze8')"></div>
+<div class="p-8">
+<h4 class="font-headline-md text-headline-md mb-2">Biology Anatomy Web</h4>
+<p class="text-on-surface-variant mb-6">Educational web interactive about human anatomy for school biology.</p>
+<button class="w-full py-3 bg-secondary-container text-on-secondary-container rounded-xl font-bold hover:bg-primary-container transition-colors">Lihat Project</button>
+</div>
+</div>
+<!-- Item 6 -->
+<div class="min-w-[300px] md:min-w-[400px] bg-white rounded-3xl overflow-hidden card-shadow group">
+<div class="h-64 bg-cover bg-center transition-transform duration-500 group-hover:scale-110" data-alt="A lifestyle photography collection showing a student at a modern white desk, with a laptop and medical textbooks. The scene is bright and airy, with soft pink ambient lighting. It represents the intersection of digital skills and medical aspiration in a high-end student setting." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAbb_FnJLJmNuDWLDhFZBnudlyVgX1zIXYlgfqHrRkn_ibVxnYg43uNDUt7gDc6b9hXjNHiFrVFSi3U3jQ77IBqQYkd1nIsqFm6DwDwfXN1S_z_whArUK8ycCwAoS_BROsKmo7q7T0x8uhrX59LMBV2fopwDZ3Aq-a2CI7jsqjixSc_hFQMZuJ4IT5GZlAQ7aqo3492sO2qz-Tz-adC9qY92XhvvhA1aTXnSPVskPfO6S5gWVddB7kq-HKwsAAdwtaG4KLppbcCxQM')"></div>
+<div class="p-8">
+<h4 class="font-headline-md text-headline-md mb-2">Portfolio 2.0</h4>
+<p class="text-on-surface-variant mb-6">Iterative design process of this personal portfolio website.</p>
+<button class="w-full py-3 bg-secondary-container text-on-secondary-container rounded-xl font-bold hover:bg-primary-container transition-colors">Lihat Project</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Experience Section -->
+<section class="py-section-gap px-margin-mobile max-w-container-max mx-auto" id="experience">
+<div class="text-center mb-16 reveal">
+<h2 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-primary mb-4">Leadership & Activities</h2>
+<p class="text-on-surface-variant">Active participation in school and community initiatives.</p>
+</div>
+<div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 reveal">
+<!-- Exp 1 -->
+<div class="p-8 bg-surface border border-outline-variant rounded-2xl hover:border-primary transition-colors group">
+<div class="w-12 h-12 bg-primary-container rounded-xl flex items-center justify-center mb-6 text-primary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined">celebration</span>
+</div>
+<h3 class="font-headline-md text-headline-md mb-2">Panitia Natal</h3>
+<p class="font-label-caps text-label-caps text-secondary mb-4">Event Coordinator</p>
+<p class="text-on-surface-variant">Organized and coordinated the logistics for the school's annual Christmas celebration, managing multiple teams.</p>
+</div>
+<!-- Exp 2 -->
+<div class="p-8 bg-surface border border-outline-variant rounded-2xl hover:border-secondary transition-colors group">
+<div class="w-12 h-12 bg-secondary-container rounded-xl flex items-center justify-center mb-6 text-secondary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined">mic</span>
+</div>
+<h3 class="font-headline-md text-headline-md mb-2">Master of Ceremony</h3>
+<p class="font-label-caps text-label-caps text-secondary mb-4">Public Speaker</p>
+<p class="text-on-surface-variant">Served as MC for various formal and informal school events, demonstrating strong communication and stage presence.</p>
+</div>
+<!-- Exp 3 -->
+<div class="p-8 bg-surface border border-outline-variant rounded-2xl hover:border-tertiary transition-colors group">
+<div class="w-12 h-12 bg-tertiary-container rounded-xl flex items-center justify-center mb-6 text-tertiary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined">computer</span>
+</div>
+<h3 class="font-headline-md text-headline-md mb-2">Junior Web Dev</h3>
+<p class="font-label-caps text-label-caps text-secondary mb-4">Project Contributor</p>
+<p class="text-on-surface-variant">Developed foundational web pages using modern HTML and CSS practices during school technology intensives.</p>
+</div>
+</div>
+</section>
+<!-- Education Timeline -->
+<section class="py-section-gap px-margin-mobile bg-surface-container-low" id="education">
+<div class="max-w-container-max mx-auto">
+<h2 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-primary text-center mb-16 reveal">Academic Journey</h2>
+<div class="relative reveal">
+<!-- Timeline Line -->
+<div class="absolute left-1/2 -translate-x-1/2 w-0.5 h-full bg-primary/20 hidden md:block"></div>
+<div class="space-y-12">
+<!-- High School -->
+<div class="flex flex-col md:flex-row items-center gap-8 relative">
+<div class="hidden md:block w-1/2 text-right pr-12">
+<h3 class="font-headline-md text-headline-md">High School</h3>
+<p class="text-on-surface-variant">Currently Pursuing - Science Stream</p>
+</div>
+<div class="w-12 h-12 bg-primary text-on-primary rounded-full flex items-center justify-center relative z-10 font-bold border-4 border-surface shadow-lg">03</div>
+<div class="md:w-1/2 md:pl-12 bg-white p-8 rounded-3xl card-shadow w-full">
+<h3 class="font-headline-md text-headline-md md:hidden mb-2">High School</h3>
+<p class="font-bold text-primary mb-4">2022 - Present</p>
+<p class="text-on-surface-variant">Focusing on biology, chemistry, and physics to build a strong foundation for medical school applications. Active in science club and leadership councils.</p>
+</div>
+</div>
+<!-- Middle School -->
+<div class="flex flex-col md:flex-row items-center gap-8 relative">
+<div class="md:w-1/2 md:pr-12 bg-white p-8 rounded-3xl card-shadow order-2 md:order-1 w-full">
+<h3 class="font-headline-md text-headline-md md:hidden mb-2">Junior High School</h3>
+<p class="font-bold text-primary mb-4">2019 - 2022</p>
+<p class="text-on-surface-variant">Excelled in academic subjects while participating in speech and debating competitions. Developed early interests in natural sciences.</p>
+</div>
+<div class="w-12 h-12 bg-primary text-on-primary rounded-full flex items-center justify-center relative z-10 font-bold border-4 border-surface shadow-lg order-1 md:order-2">02</div>
+<div class="hidden md:block w-1/2 pl-12 order-3">
+<h3 class="font-headline-md text-headline-md">Junior High School</h3>
+<p class="text-on-surface-variant">SMP Graduated with Honors</p>
+</div>
+</div>
+<!-- Primary School -->
+<div class="flex flex-col md:flex-row items-center gap-8 relative">
+<div class="hidden md:block w-1/2 text-right pr-12">
+<h3 class="font-headline-md text-headline-md">Elementary School</h3>
+<p class="text-on-surface-variant">SD - Foundation years</p>
+</div>
+<div class="w-12 h-12 bg-primary text-on-primary rounded-full flex items-center justify-center relative z-10 font-bold border-4 border-surface shadow-lg">01</div>
+<div class="md:w-1/2 md:pl-12 bg-white p-8 rounded-3xl card-shadow w-full">
+<h3 class="font-headline-md text-headline-md md:hidden mb-2">Elementary School</h3>
+<p class="font-bold text-primary mb-4">2013 - 2019</p>
+<p class="text-on-surface-variant">Awarded for consistent academic performance and active participation in cultural and arts programs.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Motivation Quote -->
+<section class="py-section-gap px-margin-mobile bg-primary text-on-primary relative overflow-hidden">
+<div class="max-w-3xl mx-auto text-center reveal relative z-10">
+<span class="material-symbols-outlined text-6xl mb-8 opacity-50" style="font-variation-settings: 'FILL' 1;">format_quote</span>
+<blockquote class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg italic leading-tight mb-8">
+                "The future belongs to those who believe in the beauty of their dreams. I am building mine through discipline and a heart for service."
+            </blockquote>
+<cite class="font-label-caps text-label-caps block tracking-widest">— Shela Maria Meka</cite>
+</div>
+<!-- Decorative Shader Background Placeholder -->
+<div class="absolute inset-0 opacity-10 pointer-events-none">
+<div class="w-full h-full bg-gradient-to-tr from-white/20 to-transparent"></div>
+</div>
+</section>
+<!-- Contact Form Section -->
+<section class="py-section-gap px-margin-mobile" id="contact">
+<div class="max-w-container-max mx-auto">
+<div class="grid md:grid-cols-2 gap-16 reveal">
+<div>
+<h2 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-primary mb-6">Let's Connect</h2>
+<p class="text-on-surface-variant mb-12 text-body-lg">Interested in working together or just want to say hi? Feel free to reach out through the form or my social channels.</p>
+<div class="space-y-8">
+<div class="flex items-center gap-6">
+<div class="w-14 h-14 bg-surface-container rounded-2xl flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">mail</span>
+</div>
+<div>
+<p class="font-label-caps text-label-caps text-secondary">EMAIL ME</p>
+<p class="font-headline-md text-headline-md">shela.meka@example.com</p>
+</div>
+</div>
+<div class="flex items-center gap-6">
+<div class="w-14 h-14 bg-surface-container rounded-2xl flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">share</span>
+</div>
+<div class="flex gap-4">
+<a class="w-12 h-12 bg-white card-shadow rounded-full flex items-center justify-center hover:bg-primary-container transition-colors" href="#"><img alt="LinkedIn" class="w-5 h-5" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCqmdTjqtk9uPLWcLEJfk9lXLOCRUzGyTYmPesMIlVMMUa9ar5Vebjc_uzCH026Eior5bjGS6tXgqbuj8pjXfrHtAuKMBu1yorg_zek2LsLDBDvsUsowk-852-aC98bh5iV9ynmDycLpFjgAB5O-v8QnRdKu1Ai_c3wNe1IyWqG3qB1xz0yujKsIp2vLqYQ3qqhsJ2m5JbFrwkGo0iOW0gwyanIzujKodPgAZaRv5Qx-lKV9LPoVzh1IxgG6cunazd0e6_BNdwfnOk"/></a>
+<a class="w-12 h-12 bg-white card-shadow rounded-full flex items-center justify-center hover:bg-primary-container transition-colors" href="#"><img alt="Instagram" class="w-5 h-5" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCQzbnXHKeb1A2hsOXg4S9HjfCKc922cVkYKlHUiv7_k5hO-IqYJ1wz7A5vx3v3BjqZXDuXf8B5KDiGHDWi_JxP9TfuJ3BxucRPOEQopwHeaNJW3ZIbAZBceBFIB1RhiMuR1X_0L7ya6fVk4Wk5ajxrf7DmqqiEhec47o5GL5eElNhpKADDzniZjajcWNIgKXsmJRK5qK-UwW6h7kXgqeMpdGgyRhi59sMDCJzNCXDozBoBqnjcUuQfkzfGkPk_4XdIzX4ixhyQuU4"/></a>
+<a class="w-12 h-12 bg-white card-shadow rounded-full flex items-center justify-center hover:bg-primary-container transition-colors" href="#"><img alt="Facebook" class="w-5 h-5" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDnmrQhn8lroiPIA9RJBcCa4I5tW1WuZQEKHbAkmubqla331nxlUGUY1SIsfGtHcmXzH_GUmFGtA-ujneY8h6H-EX2KBfAFmgFMNLCSKSpSE4H1KjWRC0iuVfzV6c65gsjotd6p-cUfGuvMUmNszlXiNmTQwK4XBAyNT-X8hfKBnWckb4207X_gdgkREXqFUUEeKQvjmytY3nQxPfKbdRZBPfUNCIuQw8iy6l_US4kepZ3NPDmCJdF6xwyXelQ8kIiHoP6SknVvmbQ"/></a>
+</div>
+</div>
+</div>
+</div>
+<form class="bg-surface p-8 md:p-12 rounded-3xl card-shadow border border-surface-variant">
+<div class="grid gap-6">
+<div>
+<label class="font-label-caps text-label-caps text-on-surface-variant mb-2 block">FULL NAME</label>
+<input class="w-full bg-accent_color_hex/10 border-none rounded-xl p-4 focus:ring-2 focus:ring-primary focus:bg-white transition-all outline-none" placeholder="John Doe" style="background-color: rgba(248, 200, 220, 0.1);" type="text"/>
+</div>
+<div>
+<label class="font-label-caps text-label-caps text-on-surface-variant mb-2 block">EMAIL ADDRESS</label>
+<input class="w-full bg-accent_color_hex/10 border-none rounded-xl p-4 focus:ring-2 focus:ring-primary focus:bg-white transition-all outline-none" placeholder="john@example.com" style="background-color: rgba(248, 200, 220, 0.1);" type="email"/>
+</div>
+<div>
+<label class="font-label-caps text-label-caps text-on-surface-variant mb-2 block">MESSAGE</label>
+<textarea class="w-full bg-accent_color_hex/10 border-none rounded-xl p-4 focus:ring-2 focus:ring-primary focus:bg-white transition-all outline-none" placeholder="How can I help you?" rows="4" style="background-color: rgba(248, 200, 220, 0.1);"></textarea>
+</div>
+<button class="w-full py-4 bg-primary text-on-primary rounded-xl font-label-caps text-label-caps hover:opacity-90 active:scale-[0.98] transition-all" type="submit">SEND MESSAGE</button>
+</div>
+</form>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-surface-container-low py-section-gap">
+<div class="flex flex-col md:flex-row justify-between items-center px-margin-mobile md:px-gutter max-w-container-max mx-auto gap-base">
+<div class="mb-8 md:mb-0">
+<a class="font-headline-md text-headline-md text-primary font-bold" href="#">Shela Maria Meka</a>
+<p class="font-label-caps text-label-caps text-on-surface-variant mt-2">© 2024 Shela Maria Meka. Aspiring Medical Specialist.</p>
+</div>
+<div class="flex gap-8">
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors" href="#">LinkedIn</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors" href="#">ResearchGate</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors" href="#">Scholar</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors" href="#contact">Contact</a>
+</div>
+</div>
+</footer>
+<script>
+        // Scroll Reveal Animation
+        function reveal() {
+            var reveals = document.querySelectorAll(".reveal");
+            for (var i = 0; i < reveals.length; i++) {
+                var windowHeight = window.innerHeight;
+                var elementTop = reveals[i].getBoundingClientRect().top;
+                var elementVisible = 150;
+                if (elementTop < windowHeight - elementVisible) {
+                    reveals[i].classList.add("active");
+                }
+            }
+        }
+        window.addEventListener("scroll", reveal);
+        reveal(); // Initial check
+
+        // Showcase Scroll Control
+        function scrollShowcase(direction) {
+            const track = document.getElementById('showcase-track');
+            const scrollAmount = 432; // card width + gap
+            track.scrollBy({
+                left: direction * scrollAmount,
+                behavior: 'smooth'
+            });
+        }
+
+        // Mobile Menu Logic
+        const menuBtn = document.getElementById('mobile-menu-btn');
+        menuBtn.addEventListener('click', () => {
+            // Basic toggle for demonstration
+            alert('Mobile menu feature placeholder - Would expand full-screen pastel menu.');
+        });
+
+        // Smooth Scroll handling for nav links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body></html>
